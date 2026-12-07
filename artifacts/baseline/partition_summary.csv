@@ -1,0 +1,4 @@
+Dataset,Applications,Columns,Dataset Percentage (%)
+Training,215257,123,69.99977236586659
+Validation,46127,123,15.000113817066707
+Test,46127,123,15.000113817066707

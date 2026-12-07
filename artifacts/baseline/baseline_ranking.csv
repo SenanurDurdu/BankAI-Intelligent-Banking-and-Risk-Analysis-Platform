@@ -1,0 +1,9 @@
+Evaluation Metric,Best Baseline Model,Best Value
+Accuracy,Logistic Regression V1,0.9196566002558154
+Balanced Accuracy,Logistic Regression V4,0.6857256194735021
+Precision,Logistic Regression V3,0.6071428571428571
+Recall,Logistic Regression V4,0.6828678839957035
+F1-Score,Logistic Regression V4,0.2611955628594905
+F2-Score,Logistic Regression V4,0.4149262498368359
+ROC-AUC,Logistic Regression V3,0.7517057507102898
+Average Precision,Logistic Regression V3,0.24036144932535763

@@ -1,0 +1,10 @@
+Metric,Before Cleaning,After Cleaning,Change
+Number of Rows,307511,307511,0
+Number of Columns,122,123,1
+Total Missing Values,9152465,9207839,55374
+Columns with Missing Values,67,68,1
+Duplicate Rows,0,0,0
+Duplicate Identifiers,0,0,0
+Missing Target Values,0,0,0
+Special Employment Values,55374,0,-55374
+Candidate Predictors,120,121,1

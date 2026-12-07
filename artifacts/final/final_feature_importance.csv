@@ -1,0 +1,271 @@
+Feature,Importance
+numerical__CREDIT_ANNUITY_RATIO,715.0
+numerical__EXT_SOURCE_3,416.0
+numerical__AGE_YEARS,380.0
+numerical__EXT_SOURCE_MEAN,316.0
+numerical__EXT_SOURCE_1,315.0
+numerical__EMPLOYMENT_YEARS,309.0
+numerical__GOODS_CREDIT_RATIO,305.0
+numerical__DAYS_ID_PUBLISH,290.0
+numerical__EMPLOYMENT_AGE_RATIO,287.0
+numerical__DAYS_REGISTRATION,264.0
+numerical__EXT_SOURCE_MIN,242.0
+numerical__DAYS_LAST_PHONE_CHANGE,235.0
+numerical__ANNUITY_INCOME_RATIO,235.0
+numerical__AMT_ANNUITY,221.0
+numerical__EXT_SOURCE_2,212.0
+numerical__CREDIT_INCOME_RATIO,200.0
+numerical__OWN_CAR_AGE,191.0
+numerical__EXT_SOURCE_MAX,190.0
+numerical__EXT_SOURCE_STD,183.0
+numerical__AMT_GOODS_PRICE,179.0
+numerical__REGION_POPULATION_RELATIVE,178.0
+numerical__AMT_REQ_CREDIT_BUREAU_YEAR,154.0
+numerical__INCOME_PER_PERSON,152.0
+numerical__AMT_CREDIT,146.0
+numerical__AMT_INCOME_TOTAL,128.0
+numerical__TOTALAREA_MODE,114.0
+numerical__HOUR_APPR_PROCESS_START,93.0
+numerical__LANDAREA_AVG,92.0
+numerical__AMT_REQ_CREDIT_BUREAU_QRT,82.0
+numerical__APARTMENTS_AVG,72.0
+numerical__YEARS_BEGINEXPLUATATION_MODE,72.0
+numerical__BASEMENTAREA_MODE,71.0
+numerical__BASEMENTAREA_AVG,71.0
+numerical__LOG_ANNUITY,68.0
+numerical__LIVINGAPARTMENTS_AVG,65.0
+numerical__REGION_RATING_CLIENT_W_CITY,65.0
+numerical__LANDAREA_MODE,62.0
+numerical__OBS_30_CNT_SOCIAL_CIRCLE,61.0
+numerical__MISSING_FEATURE_COUNT,60.0
+numerical__NONLIVINGAREA_AVG,58.0
+numerical__LIVINGAREA_AVG,57.0
+categorical__CODE_GENDER_F,56.0
+numerical__NONLIVINGAREA_MODE,55.0
+numerical__APARTMENTS_MODE,55.0
+numerical__COMMONAREA_MODE,54.0
+numerical__DEF_30_CNT_SOCIAL_CIRCLE,53.0
+numerical__COMMONAREA_AVG,53.0
+numerical__LIVINGAREA_MODE,53.0
+numerical__FLAG_WORK_PHONE,52.0
+categorical__NAME_EDUCATION_TYPE_Higher education,52.0
+numerical__NONLIVINGAREA_MEDI,51.0
+numerical__YEARS_BEGINEXPLUATATION_AVG,50.0
+numerical__LIVINGAREA_MEDI,50.0
+categorical__NAME_FAMILY_STATUS_Married,49.0
+numerical__OBS_60_CNT_SOCIAL_CIRCLE,49.0
+numerical__LIVINGAPARTMENTS_MODE,48.0
+numerical__BASEMENTAREA_MEDI,47.0
+numerical__APARTMENTS_MEDI,47.0
+numerical__YEARS_BEGINEXPLUATATION_MEDI,45.0
+numerical__LANDAREA_MEDI,43.0
+numerical__YEARS_BUILD_MODE,43.0
+numerical__DEF_60_CNT_SOCIAL_CIRCLE,40.0
+numerical__LIVINGAPARTMENTS_MEDI,40.0
+numerical__FLAG_DOCUMENT_3,39.0
+categorical__ORGANIZATION_TYPE_Self-employed,38.0
+numerical__CNT_FAM_MEMBERS,37.0
+numerical__ENTRANCES_AVG,37.0
+numerical__COMMONAREA_MEDI,37.0
+numerical__YEARS_BUILD_AVG,36.0
+numerical__LOG_GOODS_PRICE,36.0
+categorical__NAME_EDUCATION_TYPE_Secondary / secondary special,35.0
+categorical__CODE_GENDER_M,32.0
+numerical__REG_CITY_NOT_LIVE_CITY,32.0
+numerical__AMT_REQ_CREDIT_BUREAU_MON,31.0
+numerical__LOG_CREDIT,31.0
+categorical__ORGANIZATION_TYPE_Construction,29.0
+numerical__FLOORSMIN_AVG,29.0
+categorical__NAME_CONTRACT_TYPE_Cash loans,29.0
+numerical__NONLIVINGAPARTMENTS_AVG,27.0
+categorical__ORGANIZATION_TYPE_Business Entity Type 3,26.0
+numerical__NONLIVINGAPARTMENTS_MODE,25.0
+numerical__FLOORSMAX_AVG,25.0
+categorical__WEEKDAY_APPR_PROCESS_START_MONDAY,24.0
+numerical__LOG_INCOME,23.0
+categorical__ORGANIZATION_TYPE_Transport: type 3,22.0
+numerical__ENTRANCES_MODE,22.0
+categorical__NAME_FAMILY_STATUS_Single / not married,21.0
+categorical__OCCUPATION_TYPE_Drivers,19.0
+numerical__YEARS_BUILD_MEDI,19.0
+numerical__NONLIVINGAPARTMENTS_MEDI,18.0
+numerical__REGION_RATING_CLIENT,17.0
+numerical__FLOORSMAX_MEDI,17.0
+numerical__CNT_CHILDREN,16.0
+categorical__ORGANIZATION_TYPE_Military,16.0
+categorical__NAME_TYPE_SUITE_Unaccompanied,16.0
+categorical__NAME_INCOME_TYPE_Working,15.0
+categorical__ORGANIZATION_TYPE_Legal Services,15.0
+categorical__WEEKDAY_APPR_PROCESS_START_WEDNESDAY,15.0
+categorical__OCCUPATION_TYPE_Accountants,15.0
+numerical__FLAG_PHONE,15.0
+numerical__AMT_REQ_CREDIT_BUREAU_WEEK,15.0
+numerical__ENTRANCES_MEDI,14.0
+categorical__OCCUPATION_TYPE_Laborers,14.0
+numerical__FLOORSMIN_MODE,13.0
+numerical__FLOORSMIN_MEDI,13.0
+categorical__ORGANIZATION_TYPE_Realtor,13.0
+categorical__WEEKDAY_APPR_PROCESS_START_SATURDAY,13.0
+categorical__OCCUPATION_TYPE_Core staff,13.0
+categorical__FLAG_OWN_REALTY_N,13.0
+numerical__FLAG_DOCUMENT_8,13.0
+categorical__NAME_INCOME_TYPE_State servant,13.0
+numerical__AMT_REQ_CREDIT_BUREAU_DAY,12.0
+numerical__ELEVATORS_AVG,12.0
+categorical__WEEKDAY_APPR_PROCESS_START_FRIDAY,12.0
+categorical__WALLSMATERIAL_MODE_Panel,11.0
+"categorical__WALLSMATERIAL_MODE_Stone, brick",11.0
+numerical__FLAG_DOCUMENT_16,11.0
+numerical__EXT_SOURCE_1_MISSING,11.0
+categorical__NAME_FAMILY_STATUS_Separated,11.0
+numerical__ELEVATORS_MEDI,11.0
+categorical__OCCUPATION_TYPE_Security staff,11.0
+categorical__OCCUPATION_TYPE_Sales staff,11.0
+categorical__ORGANIZATION_TYPE_School,11.0
+categorical__NAME_HOUSING_TYPE_With parents,10.0
+categorical__OCCUPATION_TYPE_Low-skill Laborers,10.0
+categorical__NAME_FAMILY_STATUS_Civil marriage,10.0
+numerical__EXT_SOURCE_MISSING_COUNT,10.0
+categorical__FLAG_OWN_CAR_N,10.0
+categorical__NAME_HOUSING_TYPE_Municipal apartment,10.0
+numerical__FLOORSMAX_MODE,9.0
+categorical__NAME_HOUSING_TYPE_House / apartment,9.0
+categorical__WEEKDAY_APPR_PROCESS_START_TUESDAY,9.0
+categorical__NAME_INCOME_TYPE_Commercial associate,9.0
+numerical__REG_CITY_NOT_WORK_CITY,9.0
+categorical__WEEKDAY_APPR_PROCESS_START_THURSDAY,8.0
+categorical__FONDKAPREMONT_MODE_not specified,7.0
+categorical__ORGANIZATION_TYPE_Industry: type 9,7.0
+categorical__NAME_HOUSING_TYPE_Rented apartment,7.0
+categorical__NAME_HOUSING_TYPE_Office apartment,7.0
+numerical__FLAG_CONT_MOBILE,7.0
+numerical__AMT_REQ_CREDIT_BUREAU_HOUR,7.0
+numerical__FLAG_DOCUMENT_13,7.0
+categorical__OCCUPATION_TYPE_Private service staff,7.0
+categorical__NAME_TYPE_SUITE_Family,7.0
+categorical__NAME_EDUCATION_TYPE_Lower secondary,7.0
+categorical__OCCUPATION_TYPE_High skill tech staff,7.0
+numerical__LIVE_CITY_NOT_WORK_CITY,7.0
+categorical__ORGANIZATION_TYPE_Other,7.0
+categorical__ORGANIZATION_TYPE_Security Ministries,6.0
+numerical__FLAG_DOCUMENT_18,6.0
+categorical__ORGANIZATION_TYPE_Kindergarten,6.0
+numerical__REG_REGION_NOT_LIVE_REGION,6.0
+categorical__NAME_EDUCATION_TYPE_Academic degree,6.0
+numerical__ELEVATORS_MODE,6.0
+categorical__NAME_TYPE_SUITE_Other_B,6.0
+numerical__FLAG_DOCUMENT_5,5.0
+numerical__FLAG_DOCUMENT_6,5.0
+numerical__FLAG_DOCUMENT_21,5.0
+categorical__OCCUPATION_TYPE_Managers,5.0
+categorical__WALLSMATERIAL_MODE_Others,5.0
+categorical__ORGANIZATION_TYPE_Government,5.0
+categorical__ORGANIZATION_TYPE_Business Entity Type 1,5.0
+categorical__ORGANIZATION_TYPE_Trade: type 6,4.0
+categorical__FONDKAPREMONT_MODE_reg oper spec account,4.0
+categorical__OCCUPATION_TYPE_Missing,4.0
+categorical__NAME_TYPE_SUITE_Children,4.0
+categorical__ORGANIZATION_TYPE_Bank,4.0
+categorical__ORGANIZATION_TYPE_Trade: type 2,4.0
+categorical__ORGANIZATION_TYPE_Business Entity Type 2,4.0
+categorical__ORGANIZATION_TYPE_Police,4.0
+categorical__ORGANIZATION_TYPE_Trade: type 7,4.0
+numerical__FLAG_EMAIL,3.0
+categorical__FONDKAPREMONT_MODE_reg oper account,3.0
+numerical__EXT_SOURCE_3_MISSING,3.0
+categorical__ORGANIZATION_TYPE_Agriculture,3.0
+categorical__ORGANIZATION_TYPE_Trade: type 3,3.0
+categorical__ORGANIZATION_TYPE_Housing,3.0
+numerical__REG_REGION_NOT_WORK_REGION,3.0
+numerical__LIVE_REGION_NOT_WORK_REGION,3.0
+categorical__ORGANIZATION_TYPE_Security,3.0
+categorical__HOUSETYPE_MODE_specific housing,3.0
+categorical__NAME_FAMILY_STATUS_Widow,3.0
+categorical__FLAG_OWN_REALTY_Y,3.0
+categorical__OCCUPATION_TYPE_Cooking staff,3.0
+categorical__OCCUPATION_TYPE_Waiters/barmen staff,2.0
+categorical__ORGANIZATION_TYPE_Advertising,2.0
+categorical__ORGANIZATION_TYPE_Restaurant,2.0
+categorical__ORGANIZATION_TYPE_Industry: type 4,2.0
+categorical__FLAG_OWN_CAR_Y,2.0
+categorical__NAME_TYPE_SUITE_Missing,2.0
+categorical__ORGANIZATION_TYPE_Telecom,2.0
+categorical__ORGANIZATION_TYPE_Transport: type 4,2.0
+numerical__FLAG_DOCUMENT_11,2.0
+categorical__NAME_CONTRACT_TYPE_Revolving loans,2.0
+categorical__NAME_TYPE_SUITE_Other_A,1.0
+numerical__FLAG_DOCUMENT_14,1.0
+categorical__ORGANIZATION_TYPE_University,1.0
+numerical__FLAG_EMP_PHONE,1.0
+numerical__DAYS_EMPLOYED_ANOMALY,1.0
+categorical__NAME_EDUCATION_TYPE_Incomplete higher,1.0
+categorical__WALLSMATERIAL_MODE_Wooden,1.0
+categorical__ORGANIZATION_TYPE_Transport: type 2,1.0
+numerical__FLAG_DOCUMENT_15,1.0
+categorical__EMERGENCYSTATE_MODE_No,1.0
+categorical__ORGANIZATION_TYPE_Industry: type 1,1.0
+categorical__WEEKDAY_APPR_PROCESS_START_SUNDAY,1.0
+categorical__ORGANIZATION_TYPE_Industry: type 12,1.0
+categorical__ORGANIZATION_TYPE_Industry: type 11,1.0
+categorical__NAME_HOUSING_TYPE_Co-op apartment,1.0
+categorical__HOUSETYPE_MODE_terraced house,1.0
+categorical__ORGANIZATION_TYPE_Postal,1.0
+categorical__EMERGENCYSTATE_MODE_Missing,1.0
+categorical__ORGANIZATION_TYPE_Industry: type 7,1.0
+categorical__ORGANIZATION_TYPE_Industry: type 3,1.0
+categorical__CODE_GENDER_XNA,0.0
+numerical__EXT_SOURCE_2_MISSING,0.0
+numerical__FLAG_DOCUMENT_2,0.0
+categorical__HOUSETYPE_MODE_Missing,0.0
+categorical__ORGANIZATION_TYPE_Transport: type 1,0.0
+categorical__ORGANIZATION_TYPE_XNA,0.0
+categorical__FONDKAPREMONT_MODE_Missing,0.0
+categorical__FONDKAPREMONT_MODE_org spec account,0.0
+categorical__ORGANIZATION_TYPE_Trade: type 4,0.0
+numerical__FLAG_MOBIL,0.0
+categorical__ORGANIZATION_TYPE_Trade: type 5,0.0
+numerical__FLAG_DOCUMENT_17,0.0
+numerical__FLAG_DOCUMENT_20,0.0
+numerical__FLAG_DOCUMENT_19,0.0
+numerical__FLAG_DOCUMENT_4,0.0
+numerical__FLAG_DOCUMENT_10,0.0
+numerical__FLAG_DOCUMENT_7,0.0
+numerical__FLAG_DOCUMENT_12,0.0
+numerical__FLAG_DOCUMENT_9,0.0
+categorical__NAME_INCOME_TYPE_Businessman,0.0
+categorical__NAME_INCOME_TYPE_Student,0.0
+categorical__NAME_INCOME_TYPE_Pensioner,0.0
+"categorical__NAME_TYPE_SUITE_Spouse, partner",0.0
+categorical__NAME_TYPE_SUITE_Group of people,0.0
+categorical__OCCUPATION_TYPE_Realty agents,0.0
+categorical__OCCUPATION_TYPE_Medicine staff,0.0
+categorical__OCCUPATION_TYPE_Secretaries,0.0
+categorical__OCCUPATION_TYPE_IT staff,0.0
+categorical__OCCUPATION_TYPE_HR staff,0.0
+categorical__OCCUPATION_TYPE_Cleaning staff,0.0
+categorical__NAME_INCOME_TYPE_Unemployed,0.0
+categorical__NAME_FAMILY_STATUS_Unknown,0.0
+categorical__NAME_INCOME_TYPE_Maternity leave,0.0
+categorical__ORGANIZATION_TYPE_Emergency,0.0
+categorical__ORGANIZATION_TYPE_Culture,0.0
+categorical__ORGANIZATION_TYPE_Cleaning,0.0
+categorical__ORGANIZATION_TYPE_Hotel,0.0
+categorical__ORGANIZATION_TYPE_Electricity,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 10,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 13,0.0
+categorical__ORGANIZATION_TYPE_Insurance,0.0
+categorical__ORGANIZATION_TYPE_Medicine,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 6,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 8,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 5,0.0
+categorical__ORGANIZATION_TYPE_Industry: type 2,0.0
+categorical__ORGANIZATION_TYPE_Religion,0.0
+categorical__ORGANIZATION_TYPE_Mobile,0.0
+categorical__ORGANIZATION_TYPE_Trade: type 1,0.0
+categorical__ORGANIZATION_TYPE_Services,0.0
+categorical__WALLSMATERIAL_MODE_Block,0.0
+categorical__HOUSETYPE_MODE_block of flats,0.0
+categorical__WALLSMATERIAL_MODE_Mixed,0.0
+categorical__WALLSMATERIAL_MODE_Missing,0.0
+categorical__WALLSMATERIAL_MODE_Monolithic,0.0
+categorical__EMERGENCYSTATE_MODE_Yes,0.0

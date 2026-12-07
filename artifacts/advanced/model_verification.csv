@@ -1,0 +1,4 @@
+Model,File Name,Size (MB),File Exists,Prediction Consistency,Status
+XGBoost Tuned,xgboost_tuned.joblib,1.05,True,True,PASSED
+LightGBM Baseline,lightgbm_baseline.joblib,1.19,True,True,PASSED
+CatBoost Baseline,catboost_baseline.joblib,0.28,True,True,PASSED

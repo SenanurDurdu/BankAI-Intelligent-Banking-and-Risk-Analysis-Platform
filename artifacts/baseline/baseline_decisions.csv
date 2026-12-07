@@ -1,0 +1,10 @@
+Area,Finding,Next Action
+Accuracy,High accuracy does not ensure positive detection,Evaluate multiple metrics
+Recall,Unweighted models have low recall,Investigate class imbalance strategies
+Class Weighting,Recall increases but accuracy decreases,Evaluate alternative class weights
+Feature Engineering,Engineered features improve ROC-AUC,Compare feature sets with advanced models
+Threshold Optimization,Neither target combination was achieved,Optimize thresholds for advanced models
+Algorithm Selection,Logistic Regression has limited performance,Evaluate tree-based and boosting algorithms
+Hyperparameter Tuning,Baseline parameters are not optimized,Apply stratified cross-validation
+Data Leakage,Test data is excluded from model development,Preserve established dataset partitions
+Fairness,Demographic predictors require assessment,Evaluate subgroup performance

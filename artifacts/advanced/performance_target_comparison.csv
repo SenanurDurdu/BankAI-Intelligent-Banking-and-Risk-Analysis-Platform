@@ -1,0 +1,13 @@
+Model,Accuracy,Recall,ROC-AUC,Accuracy Target Met,Recall Target Met,ROC-AUC Target Met,All Targets Met
+LightGBM Baseline,0.8503479523923082,0.43071965628356607,0.766951116559883,True,False,False,False
+XGBoost Tuned,0.8500878010709563,0.4283029001074114,0.766569127014679,True,False,False,False
+XGBoost Baseline,0.8502,0.4221,0.7653,True,False,False,False
+XGBoost Weighted,0.8501,0.4213,0.7649,True,False,False,False
+CatBoost Baseline,0.8500227632406183,0.42105263157894735,0.7638524539979324,True,False,False,False
+Logistic Regression Tuned,0.8502,0.4033,0.7518,True,False,False,False
+Random Forest Tuned,0.8501,0.3982,0.7502,True,False,False,False
+Random Forest Balanced,0.85,0.3886,0.749,True,False,False,False
+Random Forest Baseline,0.8501,0.3859,0.7485,True,False,False,False
+Decision Tree Balanced,0.8521,0.3528,0.7194,True,False,False,False
+Decision Tree Tuned,0.8508,0.3451,0.7261,True,False,False,False
+Decision Tree Baseline,0.8555,0.3217,0.722,True,False,False,False

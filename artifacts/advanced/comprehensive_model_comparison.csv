@@ -1,0 +1,14 @@
+Model,Feature Set,Threshold,Accuracy,Balanced Accuracy,Precision,Recall,F1-Score,F2-Score,ROC-AUC,Average Precision,True Negatives,False Positives,False Negatives,True Positives,Training Time (s),Selection Rule,Both Targets Met,Best Recall at Target Accuracy,Best Accuracy at Target Recall,Source
+LightGBM Baseline,Engineered,0.15333178887647095,0.8503479523923082,0.6589605167723045,0.25113511820886175,0.43071965628356607,0.3172782118484819,0.37682657520086454,0.766951116559883,0.25790586043668196,37620.0,4783.0,2120.0,1604.0,7.124444200000653,Maximum recall at target accuracy,False,0.43071965628356607,0.7603572744813233,Saved Model
+XGBoost Tuned,Engineered,0.15331856906414032,0.8500878010709563,0.6577167638286745,0.24996082118790158,0.4283029001074114,0.31568530430479963,0.37481787846030923,0.766569127014679,0.2563314408460602,37617.0,4786.0,2129.0,1595.0,19.54076559999885,Maximum recall at target accuracy,False,0.4283029001074114,0.7603572744813233,Saved Model
+XGBoost Baseline,,0.153,0.8502,,0.2483,0.4221,,0.3703,0.7653,0.2544,,,,,,,False,,,Archived validation results
+XGBoost Weighted,,0.4169,0.8501,,0.248,0.4213,,0.3696,0.7649,0.2551,,,,,,,False,,,Archived validation results
+CatBoost Baseline,Engineered,0.15008385329868734,0.8500227632406183,0.6543746284088638,0.24770932069510268,0.42105263157894735,0.31191565546051325,0.36935833411853386,0.7638524539979324,0.2524256415570611,37641.0,4762.0,2156.0,1568.0,56.50886939999873,Maximum recall at target accuracy,False,0.42105263157894735,0.7600320853296334,Saved Model
+Logistic Regression Tuned,,0.267,0.8502,,0.2427,0.4033,,0.3562,0.7518,0.2401,,,,,,,False,,,Archived validation results
+Random Forest Tuned,,0.6265,0.8501,,0.2409,0.3982,,0.3522,0.7502,0.236,,,,,,,False,,,Archived validation results
+Random Forest Balanced,,0.6275,0.85,,0.2377,0.3886,,0.3448,0.749,0.2327,,,,,,,False,,,Archived validation results
+Random Forest Baseline,,0.1453,0.8501,,0.2369,0.3859,,0.3428,0.7485,0.2342,,,,,,,False,,,Archived validation results
+Decision Tree Balanced,,0.7092,0.8521,,0.2294,0.3528,,0.3186,0.7194,0.2,,,,,,,False,,,Archived validation results
+Decision Tree Tuned,,0.1661,0.8508,,0.2243,0.3451,,0.3115,0.7261,0.1997,,,,,,,False,,,Archived validation results
+Decision Tree Baseline,,0.1651,0.8555,,0.2244,0.3217,,0.296,0.722,0.2021,,,,,,,False,,,Archived validation results
+Soft Voting Ensemble,Engineered,0.15230769272086409,0.850066121794177,0.6568476639157197,0.24937185929648242,0.4264232008592911,0.3147047166072136,0.3734010534236268,0.7677724262208816,0.25828948233182814,37623.0,4780.0,2136.0,1588.0,0.0,Maximum recall at target accuracy,False,0.4264232008592911,0.7607908600169099,Saved Model Ensemble

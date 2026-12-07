@@ -1,0 +1,11 @@
+Verification Check,Training,Validation
+Application count preserved,PASS,PASS
+Application identifiers preserved,PASS,PASS
+Target values preserved,PASS,PASS
+Original features preserved,PASS,PASS
+All new features created,PASS,PASS
+Expected column increase,PASS,PASS
+No duplicate feature names,PASS,PASS
+No infinite values,PASS,PASS
+Valid missing score counts,PASS,PASS
+Valid total missing counts,PASS,PASS

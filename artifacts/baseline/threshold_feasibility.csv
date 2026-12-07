@@ -1,0 +1,5 @@
+Model,Best Recall at 85%+ Accuracy,Best Accuracy at 60%+ Recall,Thresholds Meeting Both Targets,Both Targets Achievable
+Logistic Regression V1,0.3657357679914071,0.7221367095193705,0,False
+Logistic Regression V2,0.37781954887218044,0.734645652221042,0,False
+Logistic Regression V3,0.38533834586466165,0.7208576321893901,0,False
+Logistic Regression V4,0.39285714285714285,0.7433607214863313,0,False

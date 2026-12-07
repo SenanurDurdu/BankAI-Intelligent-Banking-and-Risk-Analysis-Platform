@@ -1,0 +1,9 @@
+Data Characteristic,Proposed Method,Application Strategy
+Numerical missing values,Median imputation,Training data only
+Categorical missing values,Explicit missing category,Training pipeline
+Categorical features,One-hot encoding or native categorical handling,Model-dependent
+Numerical features,Standard scaling,Model-dependent
+Financial outliers,Log transformation or robust preprocessing,Evaluate during validation
+Class imbalance,Class weighting,Training data only
+Feature selection,Evaluate predictive relevance,Training and validation
+Decision threshold,Threshold optimization,Validation data only

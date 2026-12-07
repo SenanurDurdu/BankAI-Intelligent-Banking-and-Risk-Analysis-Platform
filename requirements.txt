@@ -1,0 +1,18 @@
+# BankAI project dependencies
+# Versions are pinned where they were recorded in Notebook 04.
+# Python version recorded in the project environment: 3.13.16
+
+numpy==2.5.4
+pandas==3.0.6
+matplotlib
+seaborn
+scipy
+scikit-learn==1.9.1
+joblib==1.6.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+
+# Notebook runtime
+ipykernel
+jupyter

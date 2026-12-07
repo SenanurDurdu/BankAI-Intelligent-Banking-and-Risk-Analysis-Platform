@@ -1,0 +1,18 @@
+{
+    "project": "BankAI",
+    "selected_model": "LightGBM Baseline",
+    "classification_threshold": 0.15333178887647095,
+    "test_observations": 46127,
+    "accuracy": 0.8486352895267414,
+    "recall": 0.4280343716433942,
+    "precision": 0.247285138070121,
+    "f1_score": 0.3134709931170108,
+    "f2_score": 0.3734420391715865,
+    "roc_auc": 0.7704127988532518,
+    "average_precision": 0.2574249176911965,
+    "true_negatives": 37551,
+    "false_positives": 4852,
+    "false_negatives": 2130,
+    "true_positives": 1594,
+    "model_retraining_performed": false
+}

@@ -1,0 +1,6 @@
+Step,Feature,Issue,Operation,Affected Count,Unit,Reason,Status
+1,All columns,Duplicate records,Remove exact duplicates,0,Rows,Prevent repeated observations,Completed
+2,DAYS_EMPLOYED,Special value 365243,Replace with NaN,55374,Values,Invalid employment duration,Completed
+3,DAYS_EMPLOYED_ANOMALY,Potential information loss,Create binary indicator,55374,Positive indicators,Preserve special-code information,Completed
+4,Financial features,Potential outliers,Retain observations,0,Removed rows,Extreme values may be valid,Reviewed
+5,Missing features,Missing values,Defer imputation,0,Imputed values,Prevent data leakage,Planned
