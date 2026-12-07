@@ -1,0 +1,11 @@
+Verification Check,Status
+Expected number of applications,PASS
+Expected number of columns,PASS
+Unique application identifiers,PASS
+Unique split identifiers,PASS
+Complete application identifiers,PASS
+Complete split identifiers,PASS
+Matching application identifiers,PASS
+Valid split labels,PASS
+Valid target values,PASS
+No duplicate application records,PASS

@@ -1,0 +1,9 @@
+Verification Check,Status
+Training and validation do not overlap,PASS
+Training and test do not overlap,PASS
+Validation and test do not overlap,PASS
+All applications preserved,PASS
+Expected training size,PASS
+Expected validation size,PASS
+Expected test size,PASS
+All application identifiers preserved,PASS

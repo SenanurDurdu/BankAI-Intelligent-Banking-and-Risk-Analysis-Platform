@@ -1,0 +1,681 @@
+Feature,Importance,Model
+numerical__EXT_SOURCE_MEAN,0.08045533299446106,XGBoost Tuned
+numerical__EXT_SOURCE_MIN,0.03265364095568657,XGBoost Tuned
+numerical__EXT_SOURCE_MAX,0.025526637211441994,XGBoost Tuned
+categorical__NAME_EDUCATION_TYPE_Higher education,0.014911898411810398,XGBoost Tuned
+categorical__NAME_EDUCATION_TYPE_Secondary / secondary special,0.014443956315517426,XGBoost Tuned
+categorical__CODE_GENDER_M,0.013236558996140957,XGBoost Tuned
+numerical__FLAG_DOCUMENT_3,0.011368503794074059,XGBoost Tuned
+categorical__CODE_GENDER_F,0.010774469934403896,XGBoost Tuned
+numerical__GOODS_CREDIT_RATIO,0.01018538884818554,XGBoost Tuned
+categorical__FLAG_OWN_CAR_N,0.010045703500509262,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Working,0.009277570992708206,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_HOUR,0.009185107424855232,XGBoost Tuned
+numerical__EXT_SOURCE_3,0.00915020052343607,XGBoost Tuned
+numerical__EXT_SOURCE_2,0.008883385919034481,XGBoost Tuned
+numerical__CREDIT_ANNUITY_RATIO,0.008811557665467262,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Separated,0.008271466009318829,XGBoost Tuned
+numerical__DEF_30_CNT_SOCIAL_CIRCLE,0.007947977632284164,XGBoost Tuned
+numerical__EMPLOYMENT_YEARS,0.007570323534309864,XGBoost Tuned
+numerical__EXT_SOURCE_MISSING_COUNT,0.007346228696405888,XGBoost Tuned
+numerical__OWN_CAR_AGE,0.00723244808614254,XGBoost Tuned
+numerical__AMT_GOODS_PRICE,0.007162299007177353,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Core staff,0.007126070559024811,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_State servant,0.00676969438791275,XGBoost Tuned
+numerical__REG_CITY_NOT_LIVE_CITY,0.006766985636204481,XGBoost Tuned
+numerical__AGE_YEARS,0.0065078516490757465,XGBoost Tuned
+numerical__FLAG_WORK_PHONE,0.006451472174376249,XGBoost Tuned
+numerical__LOG_ANNUITY,0.006393671967089176,XGBoost Tuned
+numerical__FLOORSMIN_MEDI,0.006239716429263353,XGBoost Tuned
+numerical__EXT_SOURCE_1,0.006222916301339865,XGBoost Tuned
+numerical__DEF_60_CNT_SOCIAL_CIRCLE,0.006198035087436438,XGBoost Tuned
+numerical__EXT_SOURCE_1_MISSING,0.006182232405990362,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Transport: type 3,0.006174568086862564,XGBoost Tuned
+numerical__EMPLOYMENT_AGE_RATIO,0.006153598427772522,XGBoost Tuned
+categorical__NAME_CONTRACT_TYPE_Cash loans,0.006133266258984804,XGBoost Tuned
+categorical__NAME_CONTRACT_TYPE_Revolving loans,0.006129737477749586,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Married,0.005968993064016104,XGBoost Tuned
+numerical__REGION_RATING_CLIENT_W_CITY,0.0059623257257044315,XGBoost Tuned
+numerical__AMT_ANNUITY,0.005896942690014839,XGBoost Tuned
+numerical__LOG_GOODS_PRICE,0.005874316208064556,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Construction,0.005821792408823967,XGBoost Tuned
+numerical__EXT_SOURCE_STD,0.00580596411600709,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Self-employed,0.005609425250440836,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_MON,0.0055180261842906475,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Sales staff,0.005510146263986826,XGBoost Tuned
+categorical__FONDKAPREMONT_MODE_not specified,0.005437755491584539,XGBoost Tuned
+numerical__REGION_RATING_CLIENT,0.005246961023658514,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_QRT,0.00524648604914546,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Panel,0.005233386531472206,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_WEEK,0.0051397234201431274,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_DAY,0.005052109714597464,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 3,0.00492843147367239,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Military,0.004889076575636864,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_Rented apartment,0.0048189121298491955,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Security,0.004734615795314312,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Other,0.004716964904218912,XGBoost Tuned
+numerical__FLOORSMAX_MODE,0.004684010520577431,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 11,0.0046818130649626255,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_School,0.0045598712749779224,XGBoost Tuned
+"categorical__NAME_TYPE_SUITE_Spouse, partner",0.004504933953285217,XGBoost Tuned
+numerical__AMT_CREDIT,0.004496256820857525,XGBoost Tuned
+numerical__MISSING_FEATURE_COUNT,0.004439954180270433,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Cleaning staff,0.004432861227542162,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Drivers,0.004425424616783857,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Accountants,0.004406203981488943,XGBoost Tuned
+numerical__DAYS_ID_PUBLISH,0.0043717981316149235,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Medicine,0.004342927131801844,XGBoost Tuned
+numerical__LOG_CREDIT,0.00429375097155571,XGBoost Tuned
+numerical__FLOORSMIN_MODE,0.004284752998501062,XGBoost Tuned
+numerical__APARTMENTS_MEDI,0.0042587947100400925,XGBoost Tuned
+categorical__NAME_EDUCATION_TYPE_Lower secondary,0.004251754377037287,XGBoost Tuned
+numerical__FLOORSMAX_AVG,0.00422254391014576,XGBoost Tuned
+numerical__EXT_SOURCE_3_MISSING,0.0042222896590828896,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Low-skill Laborers,0.004181732889264822,XGBoost Tuned
+numerical__AMT_REQ_CREDIT_BUREAU_YEAR,0.004127244930714369,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Kindergarten,0.004103041719645262,XGBoost Tuned
+categorical__FLAG_OWN_CAR_Y,0.00406305119395256,XGBoost Tuned
+numerical__CREDIT_INCOME_RATIO,0.0040106684900820255,XGBoost Tuned
+numerical__LIVINGAREA_AVG,0.004004382528364658,XGBoost Tuned
+numerical__ANNUITY_INCOME_RATIO,0.0039708903059363365,XGBoost Tuned
+numerical__LIVINGAREA_MEDI,0.003948308061808348,XGBoost Tuned
+numerical__DAYS_LAST_PHONE_CHANGE,0.0039421552792191505,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Business Entity Type 2,0.003941749222576618,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Single / not married,0.003913125954568386,XGBoost Tuned
+numerical__FLAG_DOCUMENT_16,0.003898839233443141,XGBoost Tuned
+numerical__YEARS_BEGINEXPLUATATION_MODE,0.0038831725250929594,XGBoost Tuned
+categorical__FONDKAPREMONT_MODE_reg oper spec account,0.003874206682667136,XGBoost Tuned
+numerical__TOTALAREA_MODE,0.0038272521924227476,XGBoost Tuned
+numerical__YEARS_BUILD_MEDI,0.003820875659584999,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Laborers,0.003814137075096369,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Unaccompanied,0.0037939902395009995,XGBoost Tuned
+numerical__YEARS_BEGINEXPLUATATION_AVG,0.0037656223867088556,XGBoost Tuned
+numerical__DAYS_EMPLOYED_ANOMALY,0.0037581443320959806,XGBoost Tuned
+numerical__APARTMENTS_MODE,0.003751326585188508,XGBoost Tuned
+categorical__HOUSETYPE_MODE_block of flats,0.0037422338500618935,XGBoost Tuned
+numerical__NONLIVINGAPARTMENTS_AVG,0.003742164233699441,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Civil marriage,0.0037296258378773928,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_With parents,0.0037200930528342724,XGBoost Tuned
+numerical__ELEVATORS_MEDI,0.0037190192379057407,XGBoost Tuned
+numerical__BASEMENTAREA_MEDI,0.0037107171956449747,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_WEDNESDAY,0.003709500888362527,XGBoost Tuned
+numerical__OBS_30_CNT_SOCIAL_CIRCLE,0.003688510274514556,XGBoost Tuned
+numerical__LIVINGAPARTMENTS_MEDI,0.0036610709503293037,XGBoost Tuned
+numerical__NONLIVINGAPARTMENTS_MEDI,0.0036559689324349165,XGBoost Tuned
+numerical__NONLIVINGAREA_AVG,0.003651286009699106,XGBoost Tuned
+numerical__FLOORSMIN_AVG,0.0036390493623912334,XGBoost Tuned
+numerical__LANDAREA_MEDI,0.0036297079641371965,XGBoost Tuned
+numerical__ENTRANCES_MODE,0.003606869140639901,XGBoost Tuned
+numerical__YEARS_BUILD_MODE,0.0035931456368416548,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Managers,0.00353828864172101,XGBoost Tuned
+categorical__NAME_EDUCATION_TYPE_Incomplete higher,0.0035226938780397177,XGBoost Tuned
+numerical__YEARS_BUILD_AVG,0.003517591394484043,XGBoost Tuned
+numerical__COMMONAREA_AVG,0.0035127161536365747,XGBoost Tuned
+numerical__LANDAREA_MODE,0.003510292386636138,XGBoost Tuned
+numerical__LIVINGAPARTMENTS_AVG,0.0035027340054512024,XGBoost Tuned
+numerical__APARTMENTS_AVG,0.0034982990473508835,XGBoost Tuned
+numerical__FLAG_DOCUMENT_8,0.0034893278498202562,XGBoost Tuned
+numerical__FLOORSMAX_MEDI,0.0034595418255776167,XGBoost Tuned
+categorical__OCCUPATION_TYPE_High skill tech staff,0.00345952739007771,XGBoost Tuned
+numerical__COMMONAREA_MEDI,0.0034482248593121767,XGBoost Tuned
+numerical__COMMONAREA_MODE,0.003446561051532626,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_SATURDAY,0.0034363623708486557,XGBoost Tuned
+numerical__DAYS_REGISTRATION,0.003435372607782483,XGBoost Tuned
+numerical__LIVINGAPARTMENTS_MODE,0.003432908095419407,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_MONDAY,0.003428984899073839,XGBoost Tuned
+numerical__HOUR_APPR_PROCESS_START,0.003423210233449936,XGBoost Tuned
+numerical__REGION_POPULATION_RELATIVE,0.0034166083205491304,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Family,0.0034002140164375305,XGBoost Tuned
+numerical__ELEVATORS_AVG,0.0033992286771535873,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 7,0.003398347645998001,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_THURSDAY,0.0033902861177921295,XGBoost Tuned
+numerical__AMT_INCOME_TOTAL,0.0033786697313189507,XGBoost Tuned
+numerical__YEARS_BEGINEXPLUATATION_MEDI,0.00337121426127851,XGBoost Tuned
+numerical__LOG_INCOME,0.003369865007698536,XGBoost Tuned
+numerical__ENTRANCES_MEDI,0.003361243987455964,XGBoost Tuned
+categorical__FLAG_OWN_REALTY_Y,0.0033527209889143705,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Others,0.003351951017975807,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Business Entity Type 3,0.003349323756992817,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Cooking staff,0.0033353392500430346,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_Co-op apartment,0.0033343189861625433,XGBoost Tuned
+numerical__FLAG_DOCUMENT_6,0.003312032902613282,XGBoost Tuned
+numerical__LIVE_REGION_NOT_WORK_REGION,0.0033012565691024065,XGBoost Tuned
+numerical__LANDAREA_AVG,0.0032822161447256804,XGBoost Tuned
+numerical__FLAG_EMP_PHONE,0.003275742521509528,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Security staff,0.0032532887998968363,XGBoost Tuned
+numerical__CNT_FAM_MEMBERS,0.003243125742301345,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Restaurant,0.0032414717134088278,XGBoost Tuned
+numerical__INCOME_PER_PERSON,0.0032303729094564915,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Commercial associate,0.0032094812486320734,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Realtor,0.0032035624608397484,XGBoost Tuned
+numerical__NONLIVINGAPARTMENTS_MODE,0.0032004842069000006,XGBoost Tuned
+numerical__FLAG_DOCUMENT_18,0.003196385456249118,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_House / apartment,0.003193021984770894,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Widow,0.0031639430671930313,XGBoost Tuned
+numerical__NONLIVINGAREA_MEDI,0.0031432874966412783,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 9,0.0031321365386247635,XGBoost Tuned
+numerical__REG_REGION_NOT_WORK_REGION,0.0031293556094169617,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_FRIDAY,0.0031179427169263363,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Other_B,0.003086754120886326,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Private service staff,0.0030837878584861755,XGBoost Tuned
+numerical__ELEVATORS_MODE,0.003064605873078108,XGBoost Tuned
+"categorical__WALLSMATERIAL_MODE_Stone, brick",0.003058704314753413,XGBoost Tuned
+numerical__OBS_60_CNT_SOCIAL_CIRCLE,0.0030562609899789095,XGBoost Tuned
+numerical__BASEMENTAREA_AVG,0.003044712822884321,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Transport: type 4,0.003039139788597822,XGBoost Tuned
+numerical__NONLIVINGAREA_MODE,0.0030327162239700556,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_Office apartment,0.0030258812475949526,XGBoost Tuned
+numerical__ENTRANCES_AVG,0.003018484916538,XGBoost Tuned
+numerical__LIVE_CITY_NOT_WORK_CITY,0.0030000354163348675,XGBoost Tuned
+categorical__FLAG_OWN_REALTY_N,0.002995813265442848,XGBoost Tuned
+numerical__BASEMENTAREA_MODE,0.0029333611018955708,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Police,0.002919835736975074,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Missing,0.0029171044006943703,XGBoost Tuned
+numerical__REG_CITY_NOT_WORK_CITY,0.0029091346077620983,XGBoost Tuned
+numerical__LIVINGAREA_MODE,0.0028999170754104853,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 2,0.0028806740883737803,XGBoost Tuned
+numerical__FLAG_DOCUMENT_5,0.002819364657625556,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_TUESDAY,0.0028098023030906916,XGBoost Tuned
+categorical__HOUSETYPE_MODE_terraced house,0.0028040395118296146,XGBoost Tuned
+numerical__CNT_CHILDREN,0.002781897783279419,XGBoost Tuned
+categorical__WEEKDAY_APPR_PROCESS_START_SUNDAY,0.002765915123745799,XGBoost Tuned
+numerical__FLAG_DOCUMENT_13,0.00275134458206594,XGBoost Tuned
+numerical__FLAG_PHONE,0.0027212740387767553,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Business Entity Type 1,0.0027050969656556845,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Medicine staff,0.002693353919312358,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Security Ministries,0.0026861981023103,XGBoost Tuned
+numerical__REG_REGION_NOT_LIVE_REGION,0.002579345600679517,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Bank,0.002521131420508027,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Children,0.002519892528653145,XGBoost Tuned
+numerical__FLAG_EMAIL,0.0025016269646584988,XGBoost Tuned
+categorical__HOUSETYPE_MODE_specific housing,0.0024709338322281837,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 4,0.0024598620366305113,XGBoost Tuned
+numerical__FLAG_CONT_MOBILE,0.0024398264940828085,XGBoost Tuned
+categorical__FONDKAPREMONT_MODE_Missing,0.002436203183606267,XGBoost Tuned
+categorical__FONDKAPREMONT_MODE_reg oper account,0.0023497517686337233,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Government,0.0023166737519204617,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Services,0.002200251678004861,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 1,0.0020495124626904726,XGBoost Tuned
+categorical__NAME_HOUSING_TYPE_Municipal apartment,0.0017731200205162168,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Transport: type 2,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Transport: type 1,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 6,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 5,0.0,XGBoost Tuned
+numerical__FLAG_MOBIL,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_University,0.0,XGBoost Tuned
+categorical__HOUSETYPE_MODE_Missing,0.0,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Group of people,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Advertising,0.0,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Waiters/barmen staff,0.0,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Secretaries,0.0,XGBoost Tuned
+categorical__OCCUPATION_TYPE_Realty agents,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_2,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_4,0.0,XGBoost Tuned
+categorical__OCCUPATION_TYPE_IT staff,0.0,XGBoost Tuned
+categorical__OCCUPATION_TYPE_HR staff,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_21,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_20,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_19,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_17,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_14,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_15,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_XNA,0.0,XGBoost Tuned
+categorical__FONDKAPREMONT_MODE_org spec account,0.0,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Maternity leave,0.0,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Businessman,0.0,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Missing,0.0,XGBoost Tuned
+categorical__NAME_TYPE_SUITE_Other_A,0.0,XGBoost Tuned
+categorical__CODE_GENDER_XNA,0.0,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Student,0.0,XGBoost Tuned
+numerical__EXT_SOURCE_2_MISSING,0.0,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Pensioner,0.0,XGBoost Tuned
+categorical__NAME_EDUCATION_TYPE_Academic degree,0.0,XGBoost Tuned
+categorical__NAME_INCOME_TYPE_Unemployed,0.0,XGBoost Tuned
+categorical__NAME_FAMILY_STATUS_Unknown,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_7,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_9,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_10,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_11,0.0,XGBoost Tuned
+numerical__FLAG_DOCUMENT_12,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Legal Services,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Insurance,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 8,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 7,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 5,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 6,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 13,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 2,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 12,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Industry: type 10,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Cleaning,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Culture,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Emergency,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Electricity,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Hotel,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Housing,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Agriculture,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 1,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Postal,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Religion,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Mobile,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Telecom,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 4,0.0,XGBoost Tuned
+categorical__ORGANIZATION_TYPE_Trade: type 3,0.0,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Mixed,0.0,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Missing,0.0,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Block,0.0,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Monolithic,0.0,XGBoost Tuned
+categorical__WALLSMATERIAL_MODE_Wooden,0.0,XGBoost Tuned
+categorical__EMERGENCYSTATE_MODE_Missing,0.0,XGBoost Tuned
+categorical__EMERGENCYSTATE_MODE_No,0.0,XGBoost Tuned
+categorical__EMERGENCYSTATE_MODE_Yes,0.0,XGBoost Tuned
+numerical__CREDIT_ANNUITY_RATIO,715.0,LightGBM Baseline
+numerical__EXT_SOURCE_3,416.0,LightGBM Baseline
+numerical__AGE_YEARS,380.0,LightGBM Baseline
+numerical__EXT_SOURCE_MEAN,316.0,LightGBM Baseline
+numerical__EXT_SOURCE_1,315.0,LightGBM Baseline
+numerical__EMPLOYMENT_YEARS,309.0,LightGBM Baseline
+numerical__GOODS_CREDIT_RATIO,305.0,LightGBM Baseline
+numerical__DAYS_ID_PUBLISH,290.0,LightGBM Baseline
+numerical__EMPLOYMENT_AGE_RATIO,287.0,LightGBM Baseline
+numerical__DAYS_REGISTRATION,264.0,LightGBM Baseline
+numerical__EXT_SOURCE_MIN,242.0,LightGBM Baseline
+numerical__DAYS_LAST_PHONE_CHANGE,235.0,LightGBM Baseline
+numerical__ANNUITY_INCOME_RATIO,235.0,LightGBM Baseline
+numerical__AMT_ANNUITY,221.0,LightGBM Baseline
+numerical__EXT_SOURCE_2,212.0,LightGBM Baseline
+numerical__CREDIT_INCOME_RATIO,200.0,LightGBM Baseline
+numerical__OWN_CAR_AGE,191.0,LightGBM Baseline
+numerical__EXT_SOURCE_MAX,190.0,LightGBM Baseline
+numerical__EXT_SOURCE_STD,183.0,LightGBM Baseline
+numerical__AMT_GOODS_PRICE,179.0,LightGBM Baseline
+numerical__REGION_POPULATION_RELATIVE,178.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_YEAR,154.0,LightGBM Baseline
+numerical__INCOME_PER_PERSON,152.0,LightGBM Baseline
+numerical__AMT_CREDIT,146.0,LightGBM Baseline
+numerical__AMT_INCOME_TOTAL,128.0,LightGBM Baseline
+numerical__TOTALAREA_MODE,114.0,LightGBM Baseline
+numerical__HOUR_APPR_PROCESS_START,93.0,LightGBM Baseline
+numerical__LANDAREA_AVG,92.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_QRT,82.0,LightGBM Baseline
+numerical__APARTMENTS_AVG,72.0,LightGBM Baseline
+numerical__YEARS_BEGINEXPLUATATION_MODE,72.0,LightGBM Baseline
+numerical__BASEMENTAREA_MODE,71.0,LightGBM Baseline
+numerical__BASEMENTAREA_AVG,71.0,LightGBM Baseline
+numerical__LOG_ANNUITY,68.0,LightGBM Baseline
+numerical__LIVINGAPARTMENTS_AVG,65.0,LightGBM Baseline
+numerical__REGION_RATING_CLIENT_W_CITY,65.0,LightGBM Baseline
+numerical__LANDAREA_MODE,62.0,LightGBM Baseline
+numerical__OBS_30_CNT_SOCIAL_CIRCLE,61.0,LightGBM Baseline
+numerical__MISSING_FEATURE_COUNT,60.0,LightGBM Baseline
+numerical__NONLIVINGAREA_AVG,58.0,LightGBM Baseline
+numerical__LIVINGAREA_AVG,57.0,LightGBM Baseline
+categorical__CODE_GENDER_F,56.0,LightGBM Baseline
+numerical__NONLIVINGAREA_MODE,55.0,LightGBM Baseline
+numerical__APARTMENTS_MODE,55.0,LightGBM Baseline
+numerical__COMMONAREA_MODE,54.0,LightGBM Baseline
+numerical__DEF_30_CNT_SOCIAL_CIRCLE,53.0,LightGBM Baseline
+numerical__COMMONAREA_AVG,53.0,LightGBM Baseline
+numerical__LIVINGAREA_MODE,53.0,LightGBM Baseline
+numerical__FLAG_WORK_PHONE,52.0,LightGBM Baseline
+categorical__NAME_EDUCATION_TYPE_Higher education,52.0,LightGBM Baseline
+numerical__NONLIVINGAREA_MEDI,51.0,LightGBM Baseline
+numerical__YEARS_BEGINEXPLUATATION_AVG,50.0,LightGBM Baseline
+numerical__LIVINGAREA_MEDI,50.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Married,49.0,LightGBM Baseline
+numerical__OBS_60_CNT_SOCIAL_CIRCLE,49.0,LightGBM Baseline
+numerical__LIVINGAPARTMENTS_MODE,48.0,LightGBM Baseline
+numerical__BASEMENTAREA_MEDI,47.0,LightGBM Baseline
+numerical__APARTMENTS_MEDI,47.0,LightGBM Baseline
+numerical__YEARS_BEGINEXPLUATATION_MEDI,45.0,LightGBM Baseline
+numerical__LANDAREA_MEDI,43.0,LightGBM Baseline
+numerical__YEARS_BUILD_MODE,43.0,LightGBM Baseline
+numerical__DEF_60_CNT_SOCIAL_CIRCLE,40.0,LightGBM Baseline
+numerical__LIVINGAPARTMENTS_MEDI,40.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_3,39.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Self-employed,38.0,LightGBM Baseline
+numerical__CNT_FAM_MEMBERS,37.0,LightGBM Baseline
+numerical__ENTRANCES_AVG,37.0,LightGBM Baseline
+numerical__COMMONAREA_MEDI,37.0,LightGBM Baseline
+numerical__YEARS_BUILD_AVG,36.0,LightGBM Baseline
+numerical__LOG_GOODS_PRICE,36.0,LightGBM Baseline
+categorical__NAME_EDUCATION_TYPE_Secondary / secondary special,35.0,LightGBM Baseline
+categorical__CODE_GENDER_M,32.0,LightGBM Baseline
+numerical__REG_CITY_NOT_LIVE_CITY,32.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_MON,31.0,LightGBM Baseline
+numerical__LOG_CREDIT,31.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Construction,29.0,LightGBM Baseline
+numerical__FLOORSMIN_AVG,29.0,LightGBM Baseline
+categorical__NAME_CONTRACT_TYPE_Cash loans,29.0,LightGBM Baseline
+numerical__NONLIVINGAPARTMENTS_AVG,27.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Business Entity Type 3,26.0,LightGBM Baseline
+numerical__NONLIVINGAPARTMENTS_MODE,25.0,LightGBM Baseline
+numerical__FLOORSMAX_AVG,25.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_MONDAY,24.0,LightGBM Baseline
+numerical__LOG_INCOME,23.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Transport: type 3,22.0,LightGBM Baseline
+numerical__ENTRANCES_MODE,22.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Single / not married,21.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Drivers,19.0,LightGBM Baseline
+numerical__YEARS_BUILD_MEDI,19.0,LightGBM Baseline
+numerical__NONLIVINGAPARTMENTS_MEDI,18.0,LightGBM Baseline
+numerical__REGION_RATING_CLIENT,17.0,LightGBM Baseline
+numerical__FLOORSMAX_MEDI,17.0,LightGBM Baseline
+numerical__CNT_CHILDREN,16.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Military,16.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Unaccompanied,16.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Working,15.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Legal Services,15.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_WEDNESDAY,15.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Accountants,15.0,LightGBM Baseline
+numerical__FLAG_PHONE,15.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_WEEK,15.0,LightGBM Baseline
+numerical__ENTRANCES_MEDI,14.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Laborers,14.0,LightGBM Baseline
+numerical__FLOORSMIN_MODE,13.0,LightGBM Baseline
+numerical__FLOORSMIN_MEDI,13.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Realtor,13.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_SATURDAY,13.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Core staff,13.0,LightGBM Baseline
+categorical__FLAG_OWN_REALTY_N,13.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_8,13.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_State servant,13.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_DAY,12.0,LightGBM Baseline
+numerical__ELEVATORS_AVG,12.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_FRIDAY,12.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Panel,11.0,LightGBM Baseline
+"categorical__WALLSMATERIAL_MODE_Stone, brick",11.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_16,11.0,LightGBM Baseline
+numerical__EXT_SOURCE_1_MISSING,11.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Separated,11.0,LightGBM Baseline
+numerical__ELEVATORS_MEDI,11.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Security staff,11.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Sales staff,11.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_School,11.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_With parents,10.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Low-skill Laborers,10.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Civil marriage,10.0,LightGBM Baseline
+numerical__EXT_SOURCE_MISSING_COUNT,10.0,LightGBM Baseline
+categorical__FLAG_OWN_CAR_N,10.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_Municipal apartment,10.0,LightGBM Baseline
+numerical__FLOORSMAX_MODE,9.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_House / apartment,9.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_TUESDAY,9.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Commercial associate,9.0,LightGBM Baseline
+numerical__REG_CITY_NOT_WORK_CITY,9.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_THURSDAY,8.0,LightGBM Baseline
+categorical__FONDKAPREMONT_MODE_not specified,7.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 9,7.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_Rented apartment,7.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_Office apartment,7.0,LightGBM Baseline
+numerical__FLAG_CONT_MOBILE,7.0,LightGBM Baseline
+numerical__AMT_REQ_CREDIT_BUREAU_HOUR,7.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_13,7.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Private service staff,7.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Family,7.0,LightGBM Baseline
+categorical__NAME_EDUCATION_TYPE_Lower secondary,7.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_High skill tech staff,7.0,LightGBM Baseline
+numerical__LIVE_CITY_NOT_WORK_CITY,7.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Other,7.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Security Ministries,6.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_18,6.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Kindergarten,6.0,LightGBM Baseline
+numerical__REG_REGION_NOT_LIVE_REGION,6.0,LightGBM Baseline
+categorical__NAME_EDUCATION_TYPE_Academic degree,6.0,LightGBM Baseline
+numerical__ELEVATORS_MODE,6.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Other_B,6.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_5,5.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_6,5.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_21,5.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Managers,5.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Others,5.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Government,5.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Business Entity Type 1,5.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 6,4.0,LightGBM Baseline
+categorical__FONDKAPREMONT_MODE_reg oper spec account,4.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Missing,4.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Children,4.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Bank,4.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 2,4.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Business Entity Type 2,4.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Police,4.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 7,4.0,LightGBM Baseline
+numerical__FLAG_EMAIL,3.0,LightGBM Baseline
+categorical__FONDKAPREMONT_MODE_reg oper account,3.0,LightGBM Baseline
+numerical__EXT_SOURCE_3_MISSING,3.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Agriculture,3.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 3,3.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Housing,3.0,LightGBM Baseline
+numerical__REG_REGION_NOT_WORK_REGION,3.0,LightGBM Baseline
+numerical__LIVE_REGION_NOT_WORK_REGION,3.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Security,3.0,LightGBM Baseline
+categorical__HOUSETYPE_MODE_specific housing,3.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Widow,3.0,LightGBM Baseline
+categorical__FLAG_OWN_REALTY_Y,3.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Cooking staff,3.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Waiters/barmen staff,2.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Advertising,2.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Restaurant,2.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 4,2.0,LightGBM Baseline
+categorical__FLAG_OWN_CAR_Y,2.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Missing,2.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Telecom,2.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Transport: type 4,2.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_11,2.0,LightGBM Baseline
+categorical__NAME_CONTRACT_TYPE_Revolving loans,2.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Other_A,1.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_14,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_University,1.0,LightGBM Baseline
+numerical__FLAG_EMP_PHONE,1.0,LightGBM Baseline
+numerical__DAYS_EMPLOYED_ANOMALY,1.0,LightGBM Baseline
+categorical__NAME_EDUCATION_TYPE_Incomplete higher,1.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Wooden,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Transport: type 2,1.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_15,1.0,LightGBM Baseline
+categorical__EMERGENCYSTATE_MODE_No,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 1,1.0,LightGBM Baseline
+categorical__WEEKDAY_APPR_PROCESS_START_SUNDAY,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 12,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 11,1.0,LightGBM Baseline
+categorical__NAME_HOUSING_TYPE_Co-op apartment,1.0,LightGBM Baseline
+categorical__HOUSETYPE_MODE_terraced house,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Postal,1.0,LightGBM Baseline
+categorical__EMERGENCYSTATE_MODE_Missing,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 7,1.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 3,1.0,LightGBM Baseline
+categorical__CODE_GENDER_XNA,0.0,LightGBM Baseline
+numerical__EXT_SOURCE_2_MISSING,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_2,0.0,LightGBM Baseline
+categorical__HOUSETYPE_MODE_Missing,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Transport: type 1,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_XNA,0.0,LightGBM Baseline
+categorical__FONDKAPREMONT_MODE_Missing,0.0,LightGBM Baseline
+categorical__FONDKAPREMONT_MODE_org spec account,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 4,0.0,LightGBM Baseline
+numerical__FLAG_MOBIL,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 5,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_17,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_20,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_19,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_4,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_10,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_7,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_12,0.0,LightGBM Baseline
+numerical__FLAG_DOCUMENT_9,0.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Businessman,0.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Student,0.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Pensioner,0.0,LightGBM Baseline
+"categorical__NAME_TYPE_SUITE_Spouse, partner",0.0,LightGBM Baseline
+categorical__NAME_TYPE_SUITE_Group of people,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Realty agents,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Medicine staff,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Secretaries,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_IT staff,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_HR staff,0.0,LightGBM Baseline
+categorical__OCCUPATION_TYPE_Cleaning staff,0.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Unemployed,0.0,LightGBM Baseline
+categorical__NAME_FAMILY_STATUS_Unknown,0.0,LightGBM Baseline
+categorical__NAME_INCOME_TYPE_Maternity leave,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Emergency,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Culture,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Cleaning,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Hotel,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Electricity,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 10,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 13,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Insurance,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Medicine,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 6,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 8,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 5,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Industry: type 2,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Religion,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Mobile,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Trade: type 1,0.0,LightGBM Baseline
+categorical__ORGANIZATION_TYPE_Services,0.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Block,0.0,LightGBM Baseline
+categorical__HOUSETYPE_MODE_block of flats,0.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Mixed,0.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Missing,0.0,LightGBM Baseline
+categorical__WALLSMATERIAL_MODE_Monolithic,0.0,LightGBM Baseline
+categorical__EMERGENCYSTATE_MODE_Yes,0.0,LightGBM Baseline
+EXT_SOURCE_MEAN,18.81823099805666,CatBoost Baseline
+CREDIT_ANNUITY_RATIO,9.098627895547622,CatBoost Baseline
+EXT_SOURCE_MAX,9.06763716536227,CatBoost Baseline
+EXT_SOURCE_MIN,7.904231927967313,CatBoost Baseline
+EXT_SOURCE_3,6.157299897829567,CatBoost Baseline
+GOODS_CREDIT_RATIO,3.7695463587282507,CatBoost Baseline
+AGE_YEARS,3.7063322885288392,CatBoost Baseline
+EXT_SOURCE_1,2.9691719576257296,CatBoost Baseline
+EXT_SOURCE_2,2.8116733405326095,CatBoost Baseline
+CODE_GENDER,2.5817170421622264,CatBoost Baseline
+EMPLOYMENT_AGE_RATIO,2.3266260319255117,CatBoost Baseline
+NAME_EDUCATION_TYPE,2.028453043198574,CatBoost Baseline
+AMT_GOODS_PRICE,1.3834668770727185,CatBoost Baseline
+LOG_GOODS_PRICE,1.3682740985081094,CatBoost Baseline
+AMT_ANNUITY,1.3237651494692824,CatBoost Baseline
+DAYS_ID_PUBLISH,1.195121272188731,CatBoost Baseline
+ORGANIZATION_TYPE,1.1604159859512841,CatBoost Baseline
+FLAG_DOCUMENT_3,1.0559967450689252,CatBoost Baseline
+LOG_ANNUITY,1.0514942245576355,CatBoost Baseline
+FLAG_OWN_CAR,1.0066212376200976,CatBoost Baseline
+REGION_RATING_CLIENT_W_CITY,0.9804740269041233,CatBoost Baseline
+OWN_CAR_AGE,0.9671626072996102,CatBoost Baseline
+EMPLOYMENT_YEARS,0.960977058341081,CatBoost Baseline
+LOG_CREDIT,0.8999988220211272,CatBoost Baseline
+OCCUPATION_TYPE,0.886909180167175,CatBoost Baseline
+DAYS_LAST_PHONE_CHANGE,0.8114738804298577,CatBoost Baseline
+ANNUITY_INCOME_RATIO,0.7165904908750655,CatBoost Baseline
+AMT_CREDIT,0.7015880508139254,CatBoost Baseline
+NAME_FAMILY_STATUS,0.6993307701365375,CatBoost Baseline
+EXT_SOURCE_STD,0.6474821635504887,CatBoost Baseline
+DAYS_REGISTRATION,0.583883739812655,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_QRT,0.5802562207171166,CatBoost Baseline
+FLAG_WORK_PHONE,0.5285896267595689,CatBoost Baseline
+DEF_60_CNT_SOCIAL_CIRCLE,0.5260359880187074,CatBoost Baseline
+FLAG_EMP_PHONE,0.5134922220621037,CatBoost Baseline
+DEF_30_CNT_SOCIAL_CIRCLE,0.4961151550302,CatBoost Baseline
+NAME_CONTRACT_TYPE,0.4874383928893917,CatBoost Baseline
+NAME_INCOME_TYPE,0.4355403335948213,CatBoost Baseline
+EXT_SOURCE_MISSING_COUNT,0.39370998963500314,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_YEAR,0.35760542549128593,CatBoost Baseline
+REG_CITY_NOT_LIVE_CITY,0.35386826787985304,CatBoost Baseline
+REGION_POPULATION_RELATIVE,0.33973424690520554,CatBoost Baseline
+CREDIT_INCOME_RATIO,0.32228862130636404,CatBoost Baseline
+INCOME_PER_PERSON,0.28715105148164394,CatBoost Baseline
+MISSING_FEATURE_COUNT,0.2842296366834186,CatBoost Baseline
+ELEVATORS_AVG,0.24645796110891832,CatBoost Baseline
+HOUR_APPR_PROCESS_START,0.22305158127345087,CatBoost Baseline
+EXT_SOURCE_3_MISSING,0.2092375618004148,CatBoost Baseline
+AMT_INCOME_TOTAL,0.2065780025534218,CatBoost Baseline
+YEARS_BEGINEXPLUATATION_MODE,0.15303599501485146,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_MON,0.15217446700153026,CatBoost Baseline
+BASEMENTAREA_AVG,0.13792999546283816,CatBoost Baseline
+REGION_RATING_CLIENT,0.13483000346790328,CatBoost Baseline
+EXT_SOURCE_1_MISSING,0.1301871454199275,CatBoost Baseline
+LIVINGAREA_MODE,0.1264529442238533,CatBoost Baseline
+FLAG_DOCUMENT_16,0.12273232516350095,CatBoost Baseline
+FLOORSMAX_MODE,0.11101388634781562,CatBoost Baseline
+OBS_30_CNT_SOCIAL_CIRCLE,0.11072332777710842,CatBoost Baseline
+LOG_INCOME,0.10845651063136522,CatBoost Baseline
+WALLSMATERIAL_MODE,0.10176606826721404,CatBoost Baseline
+NONLIVINGAPARTMENTS_AVG,0.08888350758084682,CatBoost Baseline
+ELEVATORS_MEDI,0.08740175807572767,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_HOUR,0.0796926657774483,CatBoost Baseline
+REG_REGION_NOT_WORK_REGION,0.07044922173455286,CatBoost Baseline
+APARTMENTS_MODE,0.07026700975556907,CatBoost Baseline
+FLAG_DOCUMENT_13,0.06912196911270779,CatBoost Baseline
+COMMONAREA_AVG,0.06693239836968395,CatBoost Baseline
+YEARS_BEGINEXPLUATATION_MEDI,0.06634942335839208,CatBoost Baseline
+NAME_HOUSING_TYPE,0.06428085895598122,CatBoost Baseline
+APARTMENTS_AVG,0.06322512023781438,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_DAY,0.06147705964721925,CatBoost Baseline
+LIVINGAREA_AVG,0.060318536750484,CatBoost Baseline
+CNT_FAM_MEMBERS,0.057631206662230004,CatBoost Baseline
+WEEKDAY_APPR_PROCESS_START,0.05711200906534363,CatBoost Baseline
+FLAG_DOCUMENT_18,0.05692109699738918,CatBoost Baseline
+COMMONAREA_MODE,0.05661402790111829,CatBoost Baseline
+NONLIVINGAREA_MODE,0.05391395417068216,CatBoost Baseline
+LANDAREA_MODE,0.0532312090811194,CatBoost Baseline
+NAME_TYPE_SUITE,0.048498909284780414,CatBoost Baseline
+ELEVATORS_MODE,0.048427240996593894,CatBoost Baseline
+LIVINGAPARTMENTS_MEDI,0.04805683538508976,CatBoost Baseline
+LIVINGAPARTMENTS_MODE,0.047813691182281993,CatBoost Baseline
+APARTMENTS_MEDI,0.04733093933992356,CatBoost Baseline
+ENTRANCES_AVG,0.04658220142058346,CatBoost Baseline
+FLAG_DOCUMENT_5,0.04444863080571933,CatBoost Baseline
+NONLIVINGAPARTMENTS_MEDI,0.04411443313932838,CatBoost Baseline
+COMMONAREA_MEDI,0.042538127131779215,CatBoost Baseline
+CNT_CHILDREN,0.03446056688392995,CatBoost Baseline
+BASEMENTAREA_MODE,0.03238498028955204,CatBoost Baseline
+NONLIVINGAPARTMENTS_MODE,0.03161856570286494,CatBoost Baseline
+NONLIVINGAREA_AVG,0.02986195511707098,CatBoost Baseline
+FLAG_DOCUMENT_21,0.028698649057462416,CatBoost Baseline
+TOTALAREA_MODE,0.028137556368869852,CatBoost Baseline
+HOUSETYPE_MODE,0.027844111157723873,CatBoost Baseline
+BASEMENTAREA_MEDI,0.027555530170447796,CatBoost Baseline
+LIVINGAREA_MEDI,0.027023734881758278,CatBoost Baseline
+ENTRANCES_MEDI,0.026728302066823032,CatBoost Baseline
+FLAG_OWN_REALTY,0.02263897033462936,CatBoost Baseline
+AMT_REQ_CREDIT_BUREAU_WEEK,0.02167561204649131,CatBoost Baseline
+LANDAREA_AVG,0.020939919084648765,CatBoost Baseline
+ENTRANCES_MODE,0.020650851936607085,CatBoost Baseline
+FLOORSMAX_MEDI,0.020457209076544032,CatBoost Baseline
+FLAG_DOCUMENT_2,0.019988873719876923,CatBoost Baseline
+FONDKAPREMONT_MODE,0.018613587094433955,CatBoost Baseline
+YEARS_BUILD_MODE,0.015464417392963432,CatBoost Baseline
+FLOORSMIN_AVG,0.014405669514952996,CatBoost Baseline
+YEARS_BUILD_AVG,0.01439624961304282,CatBoost Baseline
+OBS_60_CNT_SOCIAL_CIRCLE,0.012972153334126192,CatBoost Baseline
+LIVE_CITY_NOT_WORK_CITY,0.011530349394565778,CatBoost Baseline
+LIVINGAPARTMENTS_AVG,0.011423875608201989,CatBoost Baseline
+FLOORSMIN_MEDI,0.01088738787791005,CatBoost Baseline
+LIVE_REGION_NOT_WORK_REGION,0.010630616383325159,CatBoost Baseline
+YEARS_BUILD_MEDI,0.010629745284668993,CatBoost Baseline
+FLAG_CONT_MOBILE,0.009369739246603047,CatBoost Baseline
+EMERGENCYSTATE_MODE,0.007700493139537967,CatBoost Baseline
+REG_CITY_NOT_WORK_CITY,0.00752640312360988,CatBoost Baseline
+FLAG_DOCUMENT_20,0.0008926009539679863,CatBoost Baseline
+FLOORSMIN_MODE,0.0,CatBoost Baseline
+REG_REGION_NOT_LIVE_REGION,0.0,CatBoost Baseline
+FLOORSMAX_AVG,0.0,CatBoost Baseline
+FLAG_PHONE,0.0,CatBoost Baseline
+FLAG_EMAIL,0.0,CatBoost Baseline
+YEARS_BEGINEXPLUATATION_AVG,0.0,CatBoost Baseline
+FLAG_MOBIL,0.0,CatBoost Baseline
+FLAG_DOCUMENT_17,0.0,CatBoost Baseline
+FLAG_DOCUMENT_15,0.0,CatBoost Baseline
+FLAG_DOCUMENT_14,0.0,CatBoost Baseline
+FLAG_DOCUMENT_12,0.0,CatBoost Baseline
+FLAG_DOCUMENT_10,0.0,CatBoost Baseline
+FLAG_DOCUMENT_11,0.0,CatBoost Baseline
+FLAG_DOCUMENT_8,0.0,CatBoost Baseline
+FLAG_DOCUMENT_9,0.0,CatBoost Baseline
+FLAG_DOCUMENT_4,0.0,CatBoost Baseline
+FLAG_DOCUMENT_6,0.0,CatBoost Baseline
+FLAG_DOCUMENT_7,0.0,CatBoost Baseline
+LANDAREA_MEDI,0.0,CatBoost Baseline
+NONLIVINGAREA_MEDI,0.0,CatBoost Baseline
+FLAG_DOCUMENT_19,0.0,CatBoost Baseline
+DAYS_EMPLOYED_ANOMALY,0.0,CatBoost Baseline
+EXT_SOURCE_2_MISSING,0.0,CatBoost Baseline

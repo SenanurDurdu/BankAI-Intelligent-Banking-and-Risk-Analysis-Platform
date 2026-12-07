@@ -1,0 +1,10 @@
+,Verification Check,Status
+0,Application count preserved,PASS
+1,Application identifiers preserved,PASS
+2,Target values preserved,PASS
+3,Original features preserved,PASS
+4,All engineered features created,PASS
+5,Expected number of new features,PASS
+6,Expected column increase,PASS
+7,No duplicate feature names,PASS
+8,No infinite engineered values,PASS

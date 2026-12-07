@@ -1,0 +1,5 @@
+Algorithm,Search Time (s),Search Time (min)
+Logistic Regression,284.06,4.734333333333334
+Decision Tree,664.61,11.076833333333333
+Random Forest,4519.77,75.32950000000001
+XGBoost,299.77,4.996166666666666

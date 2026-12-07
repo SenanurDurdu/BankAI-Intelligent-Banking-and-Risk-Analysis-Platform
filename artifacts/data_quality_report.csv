@@ -1,0 +1,11 @@
+Quality Check,Status
+No duplicate records,PASS
+Unique application identifiers,PASS
+No missing application identifiers,PASS
+No missing target values,PASS
+Valid binary target values,PASS
+No remaining special employment values,PASS
+Correct anomaly indicators,PASS
+Unchanged target values,PASS
+Expected number of retained records,PASS
+Other original features unchanged,PASS

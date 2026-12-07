@@ -1,0 +1,14 @@
+,Area,Finding,Proposed Decision,Stage
+0,Class Imbalance,Positive class represents 8.07%,Evaluate class weighting,Model Training
+1,Missing Numerical Values,Several features contain missing values,Evaluate median imputation,Preprocessing
+2,Missing Categorical Values,Categorical features contain missing values,Use an explicit missing category,Preprocessing
+3,Categorical Encoding,16 categorical predictors,Evaluate one-hot encoding,Preprocessing
+4,Numerical Scaling,Different numerical feature scales,Scale features for suitable models,Preprocessing
+5,Financial Skewness,Highly skewed financial distributions,Evaluate logarithmic features,Feature Engineering
+6,External Scores,Highest numerical target associations,Retain original and combined scores,Feature Engineering
+7,Missing Patterns,Different target rates by availability,Evaluate missing-value indicators,Feature Engineering
+8,Feature Redundancy,93 highly correlated feature pairs,Evaluate redundant feature removal,Feature Selection
+9,Model Evaluation,Accuracy alone is insufficient,Evaluate multiple classification metrics,Model Evaluation
+10,Classification Threshold,Minority-class detection is important,Optimize threshold on validation data,Model Selection
+11,Fairness,Demographic group differences,Assess subgroup performance,Model Evaluation
+12,Data Leakage,Independent partitioning is required,Fit preprocessing using training data,All Modeling Stages
